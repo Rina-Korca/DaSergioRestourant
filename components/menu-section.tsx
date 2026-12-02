@@ -17,19 +17,17 @@ const categories = [
   { id: 'fleisch', label: 'Fleisch' },
   { id: 'schnitzel', label: 'Schnitzel' },
   { id: 'fisch', label: 'Fisch' },
-  { id: 'dolci', label: 'Desserts' },
 ]
 
 // Map category to menu page image
 const categoryImages: Record<string, string> = {
-  pizza: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pizza3-K2D1ypi49VsYzsrc9mRXNtx7V6XvSk.png',
-  pasta: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/pasta5-xZyEHeyAetXimfIToxp6PSKuURFHUA.png',
-  antipasti: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/vorspeisen_salate_supen1-QrQHcWxymNX2IRSYKI5rQojEvZKdL2.png',
-  salate: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/vorspeisen_salate_supen1-QrQHcWxymNX2IRSYKI5rQojEvZKdL2.png',
-  fleisch: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/schnitzel_fleisch4-dyJTYdFEeSGpAGLu3XXimNmHDd2A20.png',
-  schnitzel: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/schnitzel_fleisch4-dyJTYdFEeSGpAGLu3XXimNmHDd2A20.png',
-  fisch: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/fisch10-uFSl89s2S4SbYMe7JtM637eHJUOqKW.png',
-  dolci: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Deserts9-4gaTDMhgMrZAByQ5UTL5bAg0OA9BjU.png',
+  pizza: '/menu/pizza-schnitzel.jpg',
+  pasta: '/menu/pasta-fisch.jpg',
+  antipasti: '/menu/vorspeisen-salate.jpg',
+  salate: '/menu/vorspeisen-salate.jpg',
+  fleisch: '/menu/fleisch.jpg',
+  schnitzel: '/menu/pizza-schnitzel.jpg',
+  fisch: '/menu/pasta-fisch.jpg',
 }
 
 function MenuCard({ item, onClick, loadEager = false }: { item: MenuItem; onClick: () => void; loadEager?: boolean }) {

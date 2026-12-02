@@ -4,7 +4,7 @@ import { defaultSeoImage, getMenuJsonLd } from '@/lib/seo'
 
 const title = 'Speisekarte'
 const description =
-  'Die Speisekarte von Da Sergio in Fulda mit Pizza, Pasta, Vorspeisen, Fleisch, Fisch, Desserts, Weinen und alkoholfreien Getränken.'
+  'Die Speisekarte von Da Sergio in Fulda mit Pizza, Pasta, Vorspeisen, Fleisch, Fisch, Weinen und alkoholfreien Getränken.'
 
 export const metadata: Metadata = {
   title,

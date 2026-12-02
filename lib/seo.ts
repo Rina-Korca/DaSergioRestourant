@@ -5,7 +5,7 @@ export const metadataBase = new URL(siteUrl)
 
 export const siteName = `${restaurantInfo.name} ${restaurantInfo.tagline}`
 export const defaultDescription =
-  'Authentische italienische Küche in Fulda: Pizza, Pasta, Fleisch- und Fischgerichte, Desserts und Tischreservierung bei Da Sergio.'
+  'Authentische italienische Küche in Fulda: Pizza, Pasta, Fleisch- und Fischgerichte und Tischreservierung bei Da Sergio.'
 export const defaultSeoImage = restaurantImages[0]?.url ?? logoUrl
 
 export const businessAddress = {

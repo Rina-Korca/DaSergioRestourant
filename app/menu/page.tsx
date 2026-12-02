@@ -17,7 +17,6 @@ const categories = [
   { id: 'schnitzel', label: 'Schnitzel', pageIndex: 3 },
   { id: 'fleisch', label: 'Fleisch', pageIndex: 3 },
   { id: 'fisch', label: 'Fisch', pageIndex: 9 },
-  { id: 'dolci', label: 'Desserts', pageIndex: 8 },
 ]
 
 // Menu pages for book-flip viewer
