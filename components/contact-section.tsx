@@ -104,7 +104,7 @@ export function ContactSection() {
 
             <div className="rounded-xl overflow-hidden h-64 lg:h-80">
               <LazyMapEmbed
-                src="https://www.google.com/maps?q=50.5551481,9.6759174&hl=de&z=17&output=embed"
+                src="https://www.google.com/maps?q=50.5549974,9.6784538&hl=de&z=17&output=embed"
                 title="Da Sergio Standort"
               />
             </div>
