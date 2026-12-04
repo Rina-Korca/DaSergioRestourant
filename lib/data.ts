@@ -993,7 +993,7 @@ export const contactInfo = {
   whatsappMessage,
   whatsappUrl: `https://wa.me/${whatsappPhoneHref.replace('+', '')}?text=${encodeURIComponent(whatsappMessage)}`,
   email: 'info@da-sergio-restaurant.de',
-  googleMapsUrl: 'https://maps.google.com/?q=Heinrich-von-Bibra-Platz+1b,+36037+Fulda',
+  googleMapsUrl: 'https://maps.app.goo.gl/72NcC2eSm3mL7FPr9',
 }
 
 export const restaurantInfo = {
