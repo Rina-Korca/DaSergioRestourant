@@ -993,7 +993,7 @@ export const contactInfo = {
   whatsappMessage,
   whatsappUrl: `https://wa.me/${whatsappPhoneHref.replace('+', '')}?text=${encodeURIComponent(whatsappMessage)}`,
   email: 'info@da-sergio-restaurant.de',
-  googleMapsUrl: 'https://maps.app.goo.gl/72NcC2eSm3mL7FPr9',
+  googleMapsUrl: 'https://www.google.com/maps/place/Restaurant+%26+Pizzeria+Da+Sergio/@50.5549974,9.6784538,529m/data=!3m2!1e3!4b1!4m6!3m5!1s0x47a337f33d68e093:0xa5cddacf58bc570a!8m2!3d50.5549974!4d9.6784538!16s%2Fg%2F11xm_8fg2l!5m1!1e3',
 }
 
 export const restaurantInfo = {
